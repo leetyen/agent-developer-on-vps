@@ -1,0 +1,23 @@
+[Unit]
+Description=Panel Agen (ChatLoop/purchasing) di port 8100
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+User=deployadmin
+Group=deployadmin
+WorkingDirectory=/home/deployadmin/chatloop-api/panel
+Environment=PANEL_PORT=8100
+Environment=PANEL_PUBLIK=http://IP_SERVER:8100
+ExecStart=/usr/bin/python3 /home/deployadmin/chatloop-api/panel/app.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:/home/deployadmin/chatloop-api/data/panel.log
+StandardError=append:/home/deployadmin/chatloop-api/data/panel.log
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

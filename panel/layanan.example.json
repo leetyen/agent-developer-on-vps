@@ -1,0 +1,10 @@
+[
+  {"nama": "ChatLoop", "deskripsi": "Asisten WhatsApp AI (server WA)", "port": 13303, "jalur": "/login", "url": "http://IP_SERVER:13303/login"},
+  {"nama": "Purchase Alurbarang", "deskripsi": "Aplikasi pembelian dan alur barang", "port": 80, "jalur": "/", "url": "http://IP_SERVER/"},
+  {"nama": "Panel Agen", "deskripsi": "Panel ini: agen, job, token, port", "port": 8100, "jalur": "/", "url": "http://IP_SERVER:8100/"},
+  {"nama": "Web Pengguna", "deskripsi": "Web self-service pengguna ChatLoop", "port": 8110, "jalur": "/", "url": "http://IP_SERVER:8110/"},
+  {"nama": "n8n", "deskripsi": "Otomasi alur kerja", "port": 5678, "jalur": "/", "url": "http://IP_SERVER:5678/"},
+  {"nama": "Notifikasi WA", "deskripsi": "Endpoint kirim WhatsApp (internal, dari kontainer)", "host": "172.17.0.1", "port": 8200, "jalur": "/health", "url": ""},
+  {"nama": "phpMyAdmin", "deskripsi": "Lihat database (hanya dari server atau terowongan SSH)", "port": 8091, "jalur": "/", "url": ""},
+  {"nama": "MySQL", "deskripsi": "Database ChatLoop (internal)", "port": 3306, "jalur": "", "url": ""}
+]

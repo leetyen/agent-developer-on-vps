@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0b0f24">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel Agen</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;display=swap">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-dark">
+  <main class="p-2">
+    <div class="layar mx-auto" id="layar">
+      <header class="bar-atas d-flex align-items-center gap-2">
+        <span class="judul text-truncate flex-grow-1" id="judul">PANEL AGEN</span>
+        <span class="jam" id="jam"></span>
+        <button type="button" class="kecil btn tombol-suara" id="suara">♪ MATI</button>
+        <button type="button" class="kecil btn" id="keluar" hidden>KELUAR</button>
+      </header>
+      <section class="isi" id="isi" aria-live="polite"></section>
+      <div class="pager" id="pager" hidden></div>
+      <nav class="bar-bawah" id="bar-bawah" aria-label="Menu"></nav>
+    </div>
+  </main>
+  <script src="/static/suara.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

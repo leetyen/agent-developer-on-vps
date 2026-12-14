@@ -1,0 +1,11 @@
+.env
+*.env
+!*.env.example
+data/
+*.log
+*.db
+*.cnf
+*.bak*
+__pycache__/
+alat/sensor.lokal
+panel/layanan.json

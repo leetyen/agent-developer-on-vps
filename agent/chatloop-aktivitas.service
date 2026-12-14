@@ -1,0 +1,16 @@
+[Unit]
+Description=Pengumpul aktivitas agen ke MySQL (tanpa AI)
+After=network-online.target mysql.service
+
+[Service]
+User=deployadmin
+Group=deployadmin
+WorkingDirectory=/home/deployadmin/chatloop-api
+ExecStart=/usr/bin/php agent/aktivitas.php
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/deployadmin/chatloop-api/data/aktivitas.log
+StandardError=append:/home/deployadmin/chatloop-api/data/aktivitas.log
+
+[Install]
+WantedBy=multi-user.target
