@@ -139,7 +139,7 @@ Bot juga menjadi pintu masuk perintah: superadmin bisa menyuruh tim agen lewat W
 
 Kode di server (`~/chatloop-api`) adalah sumber utama. Untuk memasukkan perubahan terbaru ke repo:
 ```bash
-cd ~/agen-developer-vps
+cd ~/agent-developer-on-vps
 bash alat/ekspor-dari-server.sh     # salin daftar putih, sensor, dan pindai kebocoran
 git diff --stat && git add -A && git commit -m "..."
 ```

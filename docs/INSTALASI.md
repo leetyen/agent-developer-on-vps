@@ -15,8 +15,8 @@ Cara kerjanya dijelaskan di [AGEN-DEVELOPER.md](AGEN-DEVELOPER.md). Diuji untuk 
 ## 1. Ambil kode
 
 ```bash
-git clone https://github.com/leetyen/agen-developer-vps.git ~/agen-developer-vps
-cd ~/agen-developer-vps
+git clone https://github.com/leetyen/agent-developer-on-vps.git ~/agent-developer-on-vps
+cd ~/agent-developer-on-vps
 ```
 
 ## 2. Isi nilai server Anda
@@ -95,5 +95,5 @@ python3 panel/app.py tambah 62NOMOR_LAIN "Nama"    # opsional: pengguna panel ta
 
 ## 9. Memperbarui
 
-- **Di server lain, dari repo:** `cd ~/agen-developer-vps && git stash && git pull && git stash pop && bash alat/pasang-ke-server.sh`, lalu `bash ~/chatloop-api/divisi/install.sh` dan `sudo systemctl restart agen-panel chatloop-aktivitas`.
+- **Di server lain, dari repo:** `cd ~/agent-developer-on-vps && git stash && git pull && git stash pop && bash alat/pasang-ke-server.sh`, lalu `bash ~/chatloop-api/divisi/install.sh` dan `sudo systemctl restart agen-panel chatloop-aktivitas`.
 - **Di server pemilik, dari server ke repo:** lihat AGEN-DEVELOPER.md bagian 6.

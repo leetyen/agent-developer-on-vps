@@ -1,4 +1,4 @@
-# agen-developer-vps
+# agent-developer-on-vps
 
 Tim agen AI (Claude Code) yang bekerja di VPS seperti satu divisi developer, plus panel untuk memantaunya dari HP. Sebanyak mungkin pekerjaan dikerjakan skrip supaya hemat token.
 
